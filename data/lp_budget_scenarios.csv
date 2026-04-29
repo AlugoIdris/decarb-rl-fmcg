@@ -1,0 +1,6 @@
+Budget_EUR,Budget_Percent,Portfolio_P_before,Portfolio_P_after,Improvement,Scenario,Facilities_Funded,Notes
+645708,100,0.6252,0.7307,0.10550000000000004,100% (Full Solution),"F43,F10,F30,F9,F19,F4",All gap facilities funded
+516566,80,0.6252,0.6352374863900175,0.010037486390017558,80% (Moderate Scarcity),"F43,F10,F30,F9(9%)","F43, F10, F30, F9 fully funded"
+455000,70,0.6252,0.6187161803989641,-0.006483819601035834,70% (RL Primary Budget),"F43,F10,F30(42%)", Main RL experiment budget
+387424,60,0.6252,0.5924513617220963,-0.03274863827790364,60% (Severe Scarcity),"F43,F10(86%)","F43, F10 fully; F30 partial"
+322854,50,0.6252,0.5894700983355576,-0.03572990166444234,50% (Extreme Scarcity),"F43,F10(54%)",Only F43 + partial F10

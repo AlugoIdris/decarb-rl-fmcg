@@ -1,0 +1,71 @@
+
+\documentclass[12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath, amssymb}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{natbib}
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+
+\title{Adaptive Intervention Policy for FMCG Decarbonization:\\
+A Risk-Sensitive Reinforcement Learning Agent Using\\
+Rolling N-HiTS Forecast Updates}
+
+\author{Your Name \\ Warsaw University of Technology, Faculty of Power and Aeronautical Engineering}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+% PASTE ABSTRACT HERE
+\end{abstract}
+
+\section{Introduction}
+% PASTE INTRODUCTION HERE
+
+\section{Related Work}
+% PASTE RELATED WORK HERE
+
+\section{Problem Formulation}
+% PASTE PROBLEM FORMULATION HERE
+% Key CMDP equation:
+\begin{equation}
+r_t = r_{\Delta P} + r_{\text{CAPEX}} + r_{\text{CVaR}} + r_{\text{terminal}}
+\label{eq:reward}
+\end{equation}
+
+\begin{equation}
+\text{CVaR}_{\alpha}(\tilde{e}) = \frac{1}{1-\alpha} \mathbb{E}[\tilde{e} \mid \tilde{e} \geq \text{VaR}_{\alpha}(\tilde{e})]
+\label{eq:cvar}
+\end{equation}
+
+\section{Methodology}
+% PASTE METHODOLOGY HERE
+
+\section{Experimental Setup}
+% PASTE EXPERIMENTAL SETUP HERE
+
+\section{Results}
+% PASTE RESULTS HERE
+% Tables from paper3_tables.tex:
+\input{paper3_tables}
+
+\section{Discussion}
+% PASTE DISCUSSION HERE
+
+\section{Conclusion}
+% PASTE CONCLUSION HERE
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\appendix
+\section{Hyperparameter Table}
+% Table A1: PPO hyperparameters
+
+\section{Facility Technology Cost Table}
+% Table A2: from Paper 1 Appendix B
+
+\end{document}

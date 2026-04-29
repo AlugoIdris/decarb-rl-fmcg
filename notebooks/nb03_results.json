@@ -1,0 +1,62 @@
+{
+  "ppo": {
+    "bau": {
+      "scenario": "bau",
+      "reward_mean": 24.760502446151502,
+      "reward_std": 0.12188635913301615,
+      "p_target_mean": 0.8861704691223891,
+      "p_target_std": 0.003987572416573699,
+      "budget_util_mean": 1.0,
+      "budget_util_std": 0.0
+    },
+    "adverse": {
+      "scenario": "adverse",
+      "reward_mean": 20.553696603452007,
+      "reward_std": 0.0855365284303378,
+      "p_target_mean": 0.7488996411525692,
+      "p_target_std": 0.00284002555174021,
+      "budget_util_mean": 1.0,
+      "budget_util_std": 0.0
+    },
+    "favorable": {
+      "scenario": "favorable",
+      "reward_mean": 24.629643805468184,
+      "reward_std": 0.13014143704493494,
+      "p_target_mean": 0.885542347050426,
+      "p_target_std": 0.004279431797466308,
+      "budget_util_mean": 1.0,
+      "budget_util_std": 0.0
+    }
+  },
+  "lp": {
+    "bau": {
+      "scenario": "bau",
+      "reward_mean": 13.321464029397623,
+      "reward_std": 0.31784172339848293,
+      "p_target_mean": 0.5161216827667511,
+      "p_target_std": 0.010538799356766689,
+      "budget_util_mean": 0.2,
+      "budget_util_std": 0.0
+    },
+    "adverse": {
+      "scenario": "adverse",
+      "reward_mean": 10.36934953997805,
+      "reward_std": 0.2697322245682501,
+      "p_target_mean": 0.42067945978177984,
+      "p_target_std": 0.00898636657909271,
+      "budget_util_mean": 0.2,
+      "budget_util_std": 0.0
+    },
+    "favorable": {
+      "scenario": "favorable",
+      "reward_mean": 14.607530982139043,
+      "reward_std": 0.29333659889014113,
+      "p_target_mean": 0.5625957456521823,
+      "p_target_std": 0.009715411751256824,
+      "budget_util_mean": 0.2,
+      "budget_util_std": 0.0
+    }
+  },
+  "training_timesteps": 200000,
+  "seed": 42
+}

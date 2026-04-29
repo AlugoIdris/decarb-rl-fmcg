@@ -1,0 +1,36 @@
+{
+  "paper": "Paper 3 -- RL for FMCG Decarbonization",
+  "author_notes_pending": [
+    "Add 1-2 FMCG decarbonisation industry reports (Introduction)",
+    "Add repo URL (Section 5.6)",
+    "Quantify reallocation magnitude in Section 6.2 after NB03 run",
+    "Add TCFD / EU taxonomy paragraph (Section 7.2)",
+    "Add human oversight paragraph (Section 7.3)",
+    "Create Figures 1-3 (TikZ / draw.io)",
+    "Fill Table 3 (CMDP notation)",
+    "Fill Table A1 (hyperparameters from NB03)",
+    "Replace [AUTO] values with actual numbers after NB04",
+    "Replace [PAPER1_REF] with actual citation key"
+  ],
+  "figures_produced": {
+    "Fig4": "allocation_heatmap.png (NB03)",
+    "Fig5": "fig5_ablation_bars.png (NB04)",
+    "Fig6": "fig6_trajectory.png (NB04)",
+    "Fig7": "fig7_per_facility.png (NB04)",
+    "Fig8": "fig8_training_curves.png (NB04 Appendix)"
+  },
+  "tables_produced": {
+    "Table1": "paper3_tables.tex -- Main results",
+    "Table2": "paper3_tables.tex -- Ablation study"
+  },
+  "word_counts": {
+    "abstract": 309,
+    "introduction": 553,
+    "problem": 534,
+    "methodology": 588,
+    "experimental": 321,
+    "results": 622,
+    "discussion": 677,
+    "total": 3604
+  }
+}

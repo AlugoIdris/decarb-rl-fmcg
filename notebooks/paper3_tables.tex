@@ -1,0 +1,43 @@
+\begin{table}[htbp]
+\centering
+\caption{Agent performance under Adverse scenario.}
+\label{tab:main_results}
+\begin{tabular}{llllll}
+\toprule
+\textbf{Agent} & \textbf{P(target)} & \textbf{$\pm$} & \textbf{CVaR(0.9)} & \textbf{Budget util.} & \textbf{Reward} \\
+\midrule
+Full PPO & 0.7498 & 0.0021 & 0.539 & 100.0% & +20.696 \\
+No CVaR & 0.6778 & 0.0088 & 0.702 & 100.0% & +19.476 \\
+No Rolling & 0.8424 & 0.0200 & 0.635 & 100.0% & +23.606 \\
+No Constraint & 0.7155 & 0.0042 & 0.582 & 100.0% & +19.661 \\
+Static LP & 0.4241 & 0.0092 & 1.146 & 30.0% & +10.437 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Ablation study.}
+\label{tab:ablation}
+\begin{tabular}{llllllll}
+\toprule
+\textbf{Scenario} & \textbf{Agent} & \textbf{P(target) mean} & \textbf{P(target) std} & \textbf{CVaR(0.9)} & \textbf{Budget util.} & \textbf{ΔP vs Full} & \textbf{Sig.} \\
+\midrule
+Bau & Full PPO & 0.8911 & ±0.0026 & 0.445 & 100.00% & — & — \\
+Bau & No CVaR & 0.8903 & ±0.0034 & 0.452 & 100.00% & -0.0008 & ns \\
+Bau & No Rolling & 0.8893 & ±0.0230 & 0.572 & 100.00% & -0.0018 & ns \\
+Bau & No Constraint & 0.8273 & ±0.0081 & 0.488 & 100.00% & -0.0638 & *** \\
+Bau & Static LP & 0.5279 & ±0.0103 & 1.051 & 30.00% & -0.3632 & *** \\
+Adverse & Full PPO & 0.7498 & ±0.0021 & 0.539 & 100.00% & — & — \\
+Adverse & No CVaR & 0.6778 & ±0.0088 & 0.702 & 100.00% & -0.0720 & *** \\
+Adverse & No Rolling & 0.8424 & ±0.0200 & 0.635 & 100.00% & +0.0925 & *** \\
+Adverse & No Constraint & 0.7155 & ±0.0042 & 0.582 & 100.00% & -0.0343 & *** \\
+Adverse & Static LP & 0.4241 & ±0.0092 & 1.146 & 30.00% & -0.3257 & *** \\
+Favorable & Full PPO & 0.8891 & ±0.0030 & 0.422 & 100.00% & — & — \\
+Favorable & No CVaR & 0.8917 & ±0.0031 & 0.415 & 100.00% & +0.0026 & ** \\
+Favorable & No Rolling & 0.9626 & ±0.0142 & 0.473 & 100.00% & +0.0735 & *** \\
+Favorable & No Constraint & 0.8361 & ±0.0076 & 0.460 & 100.00% & -0.0530 & *** \\
+Favorable & Static LP & 0.5735 & ±0.0095 & 1.014 & 30.00% & -0.3156 & *** \\
+\bottomrule
+\end{tabular}
+\end{table}
